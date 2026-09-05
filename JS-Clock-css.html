@@ -87,13 +87,13 @@
       .hour-hand {
         --hour: calc(3 + attr(data-hour type(<number>), 0));
         rotate: calc(var(--hour) * 30deg);
-        animation-duration: 43200s;
+        animation-duration: calc(12 * 60 * 60s);
       }
 
       .minute-hand {
         --minute: calc(15 + attr(data-minute type(<number>), 0));
         rotate: calc(var(--minute) * 6deg);
-        animation-duration: 3600s;
+        animation-duration: calc(60 * 60s);
       }
 
       .second-hand {

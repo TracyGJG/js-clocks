@@ -6,9 +6,9 @@ A collection of analogue Clock implentations.
 
 Uses `Divs` with `setInterval` but there is a fault as the hour hand indicates the hour within a 24hr time frame.
 
-## Corrected
+## Revised
 
-Correction of the Original version.
+Revised of the Original version.
 
 ## RAF
 
