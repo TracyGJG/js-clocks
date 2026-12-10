@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="favicon.png" />
+    <title>JS Clock</title>
+  </head>
+  <body>
+    <h1>JS Clock</h1>
+    <p>A collection of analogue Clock implentations.</p>
+
+    <a href="./experiments/JS-Clock.html">Original</a>
+    <p>
+      Uses `Divs` with `setInterval` but there is a fault as the hour hand
+      indicates the hour within a 24hr time frame.
+    </p>
+
+    <a href="./experiments/JS-Clock-rev.html">Revised</a>
+    <p>Revised of the Original version.</p>
+
+    <a href="./experiments/JS-Clock-raf.html">RAF</a>
+    <p>
+      Replaces the `setInterval` with a `requestAnimationFrame` call that is
+      executed at 60 frames/second but only updates when the time (in ms)
+      changes by more than 1000ms.
+    </p>
+
+    <a href="./experiments/JS-Clock-css.html">CSS</a>
+    <p>
+      Replaces the JS code for updating the hands to use a CSS animation offset
+      by the `data-` attribute.
+    </p>
+
+    <a href="./experiments/JS-Clock-canvas.html">Canvas</a>
+    <p>
+      Replaces the `Divs` used in the RAF version for an HTML `Canvas` element.
+    </p>
+  </body>
+</html>
